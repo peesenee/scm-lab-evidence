@@ -14,3 +14,16 @@ Q3. In the GitHub Skills exercise you worked on a branch and used a pull request
 Q4. State which of your commands changed only your computer and which changed GitHub.
 
 - Commands such as git init, git add, git commit, git status, and git merge changed my local repository. The git push command uploaded my commits to GitHub, while git clone downloaded a repository from GitHub. The git pull command downloaded and integrated changes from GitHub into my local repository.
+
+CONCEPT:
+
+1. Repository: A folder that stores project files and keeps track of their changes.
+2. Working tree (working directory): The files in the project that can be viewed and edited.
+3. Staging area (index): A place to select and prepare changes before committing them.
+4. Commit: A saved record of changes made to the repository.
+5. Branch: A separate version of the project to work on changes without affecting the main branch
+6. Merge: Combining changes from one branch into another.
+7. Remote: An online version of repository, usually hosted on GitHub.
+8. Push: Uploading local commits to GitHub.
+9. Pull: Downloading and combining the latest changes from GitHub into local repository.
+10. Clone: Creating a copy of an existing remote repository on computer.
